@@ -9,7 +9,7 @@ It could be your personal laptop, work laptop or a VM of your choice.
 
 To complete labs 1-7, you will need:
 
-- [NodeJS](https://nodejs.org/en/download/)
+- [NodeJS](https://nodejs.org/en/download/) version 16.14.2 tested
 - A code editor of your choice, but if you ask us, we really like [Visual Studio Code](https://code.visualstudio.com/download)
 - [ngrok](https://ngrok.com/download), which is a tunnelling program that allows you to access your local web server (running in NodeJS in this case) from the Internet. And we'll need this to test teams applications.
 

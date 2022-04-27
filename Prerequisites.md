@@ -65,34 +65,4 @@ By default, end users can't upload Teams applications directly; instead an admin
 
  We have been working to get this enabled by default on developer tenants, so it may already be set for you. The change can take up to 24 hours to take effect, but usually it's much faster.
 
- If you intend to do [Lab A08](https://github.com/OfficeDev/TeamsAppCamp1/blob/main/Labs/Labs-A/Lab-A08.md) or [Lab B08](https://github.com/OfficeDev/TeamsAppCamp1/blob/main/Labs/Labs-B/Lab-B08.md)
----
-
-To complete lab 8 for licensing and monetization, you will also need: 
-
-- [PowerShell 7](https://github.com/PowerShell/PowerShell/releases/tag/v7.2.1)
-- Install the following PowerShell modules:
-  - [Microsoft Graph PowerShell SDK](https://github.com/microsoftgraph/msgraph-sdk-powershell#powershell-gallery)
-
-      ``` command
-      Install-Module Microsoft.Graph -AllowClobber -Force
-      ```
-
-  - [Azure Az PowerShell module](https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-6.4.0#installation)
-
-      ``` command
-      Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -AllowClobber -Force 
-      ```
-  
-- [.NET Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet/3.1)
-
-OPTIONAL: If you want to run these applications locally or modify them, you may find these tools helpful:
-
-- [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
-   >**Note:** use **Visual Studio Installer** to install the following development toolsets:
-  - ASP.NET and web development
-  - Azure development
-  - Office/SharePoint development
-  - .NET cross-platform development
-
-- Install [.NET Framework 4.8 Developer Pack](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net48-developer-pack-offline-installer)
+Thanks and enjoy the labs!

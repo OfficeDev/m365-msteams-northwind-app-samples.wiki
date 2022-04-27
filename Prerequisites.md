@@ -1,4 +1,4 @@
-# Welcome to the best Microsoft Teams development lab ever !
+# Welcome to the best Microsoft Teams development lab ever!
 For you to succeed from day 1, we'd like you to be well prepared 🚀.
 Here are somethings you can set up before we do the labs. 
 

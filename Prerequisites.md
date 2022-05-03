@@ -1,9 +1,9 @@
 # Welcome to the best Microsoft Teams development lab ever!
 
-At least we hope so! This is, as far as we know, the first and only lab about _extending_ or _migrating_ an existing application to Microsoft Teams, rather than starting from scratch.
+At least we hope so! This is, as far as we know, the first and only lab about _extending_ or _migrating_ an existing application to Microsoft Teams, rather than starting from scratch. You will be provided with a simple, working web-based application in the very first lab, and as you go through the labs, you'll extend it into a full-featured Teams application.
 
 For you to succeed from day 1, we'd like you to be well prepared 🚀.
-Here are somethings you can set up before we do the labs. 
+Here are some things you can set up before doing the labs. 
 
 ## Your set up
 
@@ -12,7 +12,7 @@ It could be your personal laptop, work laptop or a VM of your choice.
 
 To complete these labs you will need:
 
-- [NodeJS](https://nodejs.org/en/download/) version 16.14.2 tested
+- [NodeJS](https://nodejs.org/en/download/) versions 14.17.4 and 16.14.2 tested
 - A code editor of your choice, but if you ask us, we really like [Visual Studio Code](https://code.visualstudio.com/download)
 - [ngrok](https://ngrok.com/download), which is a tunnelling program that allows you to access your local web server (running in NodeJS in this case) from the Internet. And we'll need this to test teams applications. NOTE: There are work-arounds for using ngrok in most of the labs but it's significantly easier if you use ngrok and the lab instructions all assume you're using it. For details, see [this video](https://www.youtube.com/watch?v=A5U-3o-mHD0).
 
